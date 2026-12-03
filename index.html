@@ -1427,24 +1427,6 @@ const VIEWS = [
     },
     {
      "no": 7,
-     "id": "map04540",
-     "term": "Gap junction",
-     "cls": "KEGG",
-     "groups": [
-      "F"
-     ],
-     "grp": {
-      "F": 209,
-      "G": 0,
-      "H": 0
-     },
-     "n_genes": 11,
-     "degree": 3,
-     "min_P": 7.99612043333249e-05,
-     "min_FDR": 0.0019340616298123
-    },
-    {
-     "no": 8,
      "id": "map00260",
      "term": "Glycine, serine and threonine metabolism",
      "cls": "KEGG",
@@ -1462,7 +1444,7 @@ const VIEWS = [
      "min_FDR": 0.00203379375585723
     },
     {
-     "no": 9,
+     "no": 8,
      "id": "map00290",
      "term": "Valine, leucine and isoleucine biosynthesis",
      "cls": "KEGG",
@@ -1480,7 +1462,7 @@ const VIEWS = [
      "min_FDR": 0.0026310417459598
     },
     {
-     "no": 10,
+     "no": 9,
      "id": "map00590",
      "term": "Arachidonic acid metabolism",
      "cls": "KEGG",
@@ -1498,7 +1480,7 @@ const VIEWS = [
      "min_FDR": 0.00266993207568673
     },
     {
-     "no": 11,
+     "no": 10,
      "id": "map01200",
      "term": "Carbon metabolism",
      "cls": "KEGG",
@@ -1516,7 +1498,7 @@ const VIEWS = [
      "min_FDR": 0.00306076145900525
     },
     {
-     "no": 12,
+     "no": 11,
      "id": "map00620",
      "term": "Pyruvate metabolism",
      "cls": "KEGG",
@@ -1534,25 +1516,7 @@ const VIEWS = [
      "min_FDR": 0.00725086615730305
     },
     {
-     "no": 13,
-     "id": "map05132",
-     "term": "Salmonella infection",
-     "cls": "KEGG",
-     "groups": [
-      "F"
-     ],
-     "grp": {
-      "F": 209,
-      "G": 0,
-      "H": 0
-     },
-     "n_genes": 16,
-     "degree": 3,
-     "min_P": 0.000635330283542699,
-     "min_FDR": 0.0111760372605011
-    },
-    {
-     "no": 14,
+     "no": 12,
      "id": "map04723",
      "term": "Retrograde endocannabinoid signaling",
      "cls": "KEGG",
@@ -1570,7 +1534,7 @@ const VIEWS = [
      "min_FDR": 0.0346039550162387
     },
     {
-     "no": 15,
+     "no": 13,
      "id": "map04624",
      "term": "Toll and Imd signaling pathway",
      "cls": "KEGG",
@@ -1588,7 +1552,7 @@ const VIEWS = [
      "min_FDR": 0.0346039550162387
     },
     {
-     "no": 16,
+     "no": 14,
      "id": "map04141",
      "term": "Protein processing in endoplasmic reticulum",
      "cls": "KEGG",
@@ -1606,7 +1570,7 @@ const VIEWS = [
      "min_FDR": 0.0394146316125014
     },
     {
-     "no": 17,
+     "no": 15,
      "id": "map04213",
      "term": "Longevity regulating pathway - multiple species",
      "cls": "KEGG",
@@ -1625,16 +1589,6 @@ const VIEWS = [
     }
    ],
    "edges": [
-    {
-     "source": "map04814",
-     "target": "map05132",
-     "jaccard": 0.536
-    },
-    {
-     "source": "map04814",
-     "target": "map04540",
-     "jaccard": 0.357
-    },
     {
      "source": "map04814",
      "target": "map04145",
@@ -1666,16 +1620,6 @@ const VIEWS = [
      "jaccard": 0.423
     },
     {
-     "source": "map04145",
-     "target": "map04540",
-     "jaccard": 0.667
-    },
-    {
-     "source": "map04145",
-     "target": "map05132",
-     "jaccard": 0.5
-    },
-    {
      "source": "map01230",
      "target": "map01200",
      "jaccard": 0.476
@@ -1694,11 +1638,6 @@ const VIEWS = [
      "source": "map01230",
      "target": "map00620",
      "jaccard": 0.211
-    },
-    {
-     "source": "map04540",
-     "target": "map05132",
-     "jaccard": 0.588
     },
     {
      "source": "map00260",
@@ -2390,52 +2329,6 @@ const VIEWS = [
     },
     {
      "no": 13,
-     "id": "map04976",
-     "term": "Bile secretion",
-     "cls": "KEGG",
-     "groups": [
-      "FFat",
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 16,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 19,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 27,
-     "degree": 6,
-     "min_P": 0.0004,
-     "min_FDR": 0.00994,
-     "total": 35
-    },
-    {
-     "no": 14,
-     "id": "map00604",
-     "term": "Glycosphingolipid biosynthesis - ganglio series",
-     "cls": "KEGG",
-     "groups": [
-      "FFat",
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 6,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 7,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 9,
-     "degree": 8,
-     "min_P": 0.0013,
-     "min_FDR": 0.01988,
-     "total": 13
-    },
-    {
-     "no": 15,
      "id": "map00620",
      "term": "Pyruvate metabolism",
      "cls": "KEGG",
@@ -2459,7 +2352,7 @@ const VIEWS = [
      "total": 33
     },
     {
-     "no": 16,
+     "no": 14,
      "id": "map00511",
      "term": "Other glycan degradation",
      "cls": "KEGG",
@@ -2483,7 +2376,7 @@ const VIEWS = [
      "total": 26
     },
     {
-     "no": 17,
+     "no": 15,
      "id": "map00380",
      "term": "Tryptophan metabolism",
      "cls": "KEGG",
@@ -2507,7 +2400,7 @@ const VIEWS = [
      "total": 32
     },
     {
-     "no": 18,
+     "no": 16,
      "id": "map00770",
      "term": "Pantothenate and CoA biosynthesis",
      "cls": "KEGG",
@@ -2531,7 +2424,7 @@ const VIEWS = [
      "total": 21
     },
     {
-     "no": 19,
+     "no": 17,
      "id": "map00600",
      "term": "Sphingolipid metabolism",
      "cls": "KEGG",
@@ -2553,7 +2446,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 20,
+     "no": 18,
      "id": "map00750",
      "term": "Vitamin B6 metabolism",
      "cls": "KEGG",
@@ -2577,7 +2470,7 @@ const VIEWS = [
      "total": 15
     },
     {
-     "no": 21,
+     "no": 19,
      "id": "map00410",
      "term": "beta-Alanine metabolism",
      "cls": "KEGG",
@@ -2601,30 +2494,7 @@ const VIEWS = [
      "total": 29
     },
     {
-     "no": 22,
-     "id": "map00603",
-     "term": "Glycosphingolipid biosynthesis - globo and isoglobo series",
-     "cls": "KEGG",
-     "groups": [
-      "FFat",
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 6,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 7,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 9,
-     "degree": 7,
-     "min_P": 0.0027,
-     "min_FDR": 0.02525,
-     "total": 13
-    },
-    {
-     "no": 23,
+     "no": 20,
      "id": "map00062",
      "term": "Fatty acid elongation",
      "cls": "KEGG",
@@ -2648,7 +2518,7 @@ const VIEWS = [
      "total": 26
     },
     {
-     "no": 24,
+     "no": 21,
      "id": "map00330",
      "term": "Arginine and proline metabolism",
      "cls": "KEGG",
@@ -2671,7 +2541,7 @@ const VIEWS = [
      "total": 21
     },
     {
-     "no": 25,
+     "no": 22,
      "id": "map00981",
      "term": "Insect hormone biosynthesis",
      "cls": "KEGG",
@@ -2696,7 +2566,7 @@ const VIEWS = [
      "total": 40
     },
     {
-     "no": 26,
+     "no": 23,
      "id": "map00350",
      "term": "Tyrosine metabolism",
      "cls": "KEGG",
@@ -2720,30 +2590,7 @@ const VIEWS = [
      "total": 36
     },
     {
-     "no": 27,
-     "id": "map04974",
-     "term": "Protein digestion and absorption",
-     "cls": "KEGG",
-     "groups": [
-      "FMid",
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 12,
-      "FHead": 0,
-      "MFat": 12,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 17,
-     "degree": 6,
-     "min_P": 0.0001,
-     "min_FDR": 0.00317,
-     "total": 24
-    },
-    {
-     "no": 28,
+     "no": 24,
      "id": "map00280",
      "term": "Valine, leucine and isoleucine degradation",
      "cls": "KEGG",
@@ -2766,7 +2613,7 @@ const VIEWS = [
      "total": 23
     },
     {
-     "no": 29,
+     "no": 25,
      "id": "map00071",
      "term": "Fatty acid degradation",
      "cls": "KEGG",
@@ -2788,29 +2635,7 @@ const VIEWS = [
      "total": 10
     },
     {
-     "no": 30,
-     "id": "map04973",
-     "term": "Carbohydrate digestion and absorption",
-     "cls": "KEGG",
-     "groups": [
-      "FMid"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 7,
-      "FHead": 0,
-      "MFat": 0,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 7,
-     "degree": 4,
-     "min_P": 0.0016,
-     "min_FDR": 0.02958,
-     "total": 7
-    },
-    {
-     "no": 31,
+     "no": 26,
      "id": "map00500",
      "term": "Starch and sucrose metabolism",
      "cls": "KEGG",
@@ -2833,7 +2658,7 @@ const VIEWS = [
      "total": 17
     },
     {
-     "no": 32,
+     "no": 27,
      "id": "map00020",
      "term": "Citrate cycle (TCA cycle)",
      "cls": "KEGG",
@@ -2856,7 +2681,7 @@ const VIEWS = [
      "total": 19
     },
     {
-     "no": 33,
+     "no": 28,
      "id": "map01040",
      "term": "Biosynthesis of unsaturated fatty acids",
      "cls": "KEGG",
@@ -2880,7 +2705,7 @@ const VIEWS = [
      "total": 39
     },
     {
-     "no": 34,
+     "no": 29,
      "id": "map01212",
      "term": "Fatty acid metabolism",
      "cls": "KEGG",
@@ -2904,7 +2729,7 @@ const VIEWS = [
      "total": 56
     },
     {
-     "no": 35,
+     "no": 30,
      "id": "map00061",
      "term": "Fatty acid biosynthesis",
      "cls": "KEGG",
@@ -2926,7 +2751,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 36,
+     "no": 31,
      "id": "map00630",
      "term": "Glyoxylate and dicarboxylate metabolism",
      "cls": "KEGG",
@@ -2948,7 +2773,7 @@ const VIEWS = [
      "total": 13
     },
     {
-     "no": 37,
+     "no": 32,
      "id": "map03320",
      "term": "PPAR signaling pathway",
      "cls": "KEGG",
@@ -2971,7 +2796,7 @@ const VIEWS = [
      "total": 32
     },
     {
-     "no": 38,
+     "no": 33,
      "id": "map00130",
      "term": "Ubiquinone and other terpenoid-quinone biosynthesis",
      "cls": "KEGG",
@@ -2993,7 +2818,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 39,
+     "no": 34,
      "id": "map00470",
      "term": "D-Amino acid metabolism",
      "cls": "KEGG",
@@ -3016,7 +2841,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 40,
+     "no": 35,
      "id": "map00360",
      "term": "Phenylalanine metabolism",
      "cls": "KEGG",
@@ -3039,7 +2864,7 @@ const VIEWS = [
      "total": 17
     },
     {
-     "no": 41,
+     "no": 36,
      "id": "map02010",
      "term": "ABC transporters",
      "cls": "KEGG",
@@ -3062,29 +2887,7 @@ const VIEWS = [
      "total": 20
     },
     {
-     "no": 42,
-     "id": "map04820",
-     "term": "Cytoskeleton in muscle cells",
-     "cls": "KEGG",
-     "groups": [
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 14,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 14,
-     "degree": 5,
-     "min_P": 0.0018,
-     "min_FDR": 0.02238,
-     "total": 14
-    },
-    {
-     "no": 43,
+     "no": 37,
      "id": "map04213",
      "term": "Longevity regulating pathway - multiple species",
      "cls": "KEGG",
@@ -3106,7 +2909,7 @@ const VIEWS = [
      "total": 15
     },
     {
-     "no": 44,
+     "no": 38,
      "id": "map00220",
      "term": "Arginine biosynthesis",
      "cls": "KEGG",
@@ -3129,7 +2932,7 @@ const VIEWS = [
      "total": 19
     },
     {
-     "no": 45,
+     "no": 39,
      "id": "map04512",
      "term": "ECM-receptor interaction",
      "cls": "KEGG",
@@ -3151,29 +2954,7 @@ const VIEWS = [
      "total": 9
     },
     {
-     "no": 46,
-     "id": "map00532",
-     "term": "Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate",
-     "cls": "KEGG",
-     "groups": [
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 6,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 6,
-     "degree": 18,
-     "min_P": 0.0023,
-     "min_FDR": 0.02369,
-     "total": 6
-    },
-    {
-     "no": 47,
+     "no": 40,
      "id": "map01232",
      "term": "Nucleotide metabolism",
      "cls": "KEGG",
@@ -3195,7 +2976,7 @@ const VIEWS = [
      "total": 15
     },
     {
-     "no": 48,
+     "no": 41,
      "id": "map00670",
      "term": "One carbon pool by folate",
      "cls": "KEGG",
@@ -3217,7 +2998,7 @@ const VIEWS = [
      "total": 10
     },
     {
-     "no": 49,
+     "no": 42,
      "id": "map00010",
      "term": "Glycolysis / Gluconeogenesis",
      "cls": "KEGG",
@@ -3240,7 +3021,7 @@ const VIEWS = [
      "total": 29
     },
     {
-     "no": 50,
+     "no": 43,
      "id": "map04518",
      "term": "Integrin signaling",
      "cls": "KEGG",
@@ -3262,52 +3043,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 51,
-     "id": "map00531",
-     "term": "Glycosaminoglycan degradation",
-     "cls": "KEGG",
-     "groups": [
-      "MFat",
-      "MHead"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 9,
-      "MMid": 0,
-      "MHead": 8
-     },
-     "n_genes": 13,
-     "degree": 8,
-     "min_P": 0.0031,
-     "min_FDR": 0.03112,
-     "total": 17
-    },
-    {
-     "no": 52,
-     "id": "map04977",
-     "term": "Vitamin digestion and absorption",
-     "cls": "KEGG",
-     "groups": [
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 7,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 7,
-     "degree": 10,
-     "min_P": 0.0038,
-     "min_FDR": 0.03151,
-     "total": 7
-    },
-    {
-     "no": 53,
+     "no": 44,
      "id": "map00910",
      "term": "Nitrogen metabolism",
      "cls": "KEGG",
@@ -3329,7 +3065,7 @@ const VIEWS = [
      "total": 7
     },
     {
-     "no": 54,
+     "no": 45,
      "id": "map00640",
      "term": "Propanoate metabolism",
      "cls": "KEGG",
@@ -3351,7 +3087,7 @@ const VIEWS = [
      "total": 10
     },
     {
-     "no": 55,
+     "no": 46,
      "id": "map04152",
      "term": "AMPK signaling pathway",
      "cls": "KEGG",
@@ -3374,7 +3110,7 @@ const VIEWS = [
      "total": 32
     },
     {
-     "no": 56,
+     "no": 47,
      "id": "map04122",
      "term": "Sulfur relay system",
      "cls": "KEGG",
@@ -3396,29 +3132,7 @@ const VIEWS = [
      "total": 6
     },
     {
-     "no": 57,
-     "id": "map00534",
-     "term": "Glycosaminoglycan biosynthesis - heparan sulfate / heparin",
-     "cls": "KEGG",
-     "groups": [
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 7,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 7,
-     "degree": 5,
-     "min_P": 0.0052,
-     "min_FDR": 0.03806,
-     "total": 7
-    },
-    {
-     "no": 58,
+     "no": 48,
      "id": "map00230",
      "term": "Purine metabolism",
      "cls": "KEGG",
@@ -3440,7 +3154,7 @@ const VIEWS = [
      "total": 19
     },
     {
-     "no": 59,
+     "no": 49,
      "id": "map04910",
      "term": "Insulin signaling pathway",
      "cls": "KEGG",
@@ -3462,7 +3176,7 @@ const VIEWS = [
      "total": 16
     },
     {
-     "no": 60,
+     "no": 50,
      "id": "map00260",
      "term": "Glycine, serine and threonine metabolism",
      "cls": "KEGG",
@@ -3484,29 +3198,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 61,
-     "id": "map04920",
-     "term": "Adipocytokine signaling pathway",
-     "cls": "KEGG",
-     "groups": [
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 8,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 8,
-     "degree": 11,
-     "min_P": 0.0064,
-     "min_FDR": 0.04129,
-     "total": 8
-    },
-    {
-     "no": 62,
+     "no": 51,
      "id": "map00240",
      "term": "Pyrimidine metabolism",
      "cls": "KEGG",
@@ -3528,7 +3220,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 63,
+     "no": 52,
      "id": "map04146",
      "term": "Peroxisome",
      "cls": "KEGG",
@@ -3550,7 +3242,7 @@ const VIEWS = [
      "total": 22
     },
     {
-     "no": 64,
+     "no": 53,
      "id": "map00730",
      "term": "Thiamine metabolism",
      "cls": "KEGG",
@@ -3572,7 +3264,7 @@ const VIEWS = [
      "total": 7
     },
     {
-     "no": 65,
+     "no": 54,
      "id": "map00250",
      "term": "Alanine, aspartate and glutamate metabolism",
      "cls": "KEGG",
@@ -3594,7 +3286,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 66,
+     "no": 55,
      "id": "map04142",
      "term": "Lysosome",
      "cls": "KEGG",
@@ -3616,29 +3308,7 @@ const VIEWS = [
      "total": 26
     },
     {
-     "no": 67,
-     "id": "map00601",
-     "term": "Glycosphingolipid biosynthesis - lacto and neolacto series",
-     "cls": "KEGG",
-     "groups": [
-      "MFat"
-     ],
-     "grp": {
-      "FFat": 0,
-      "FMid": 0,
-      "FHead": 0,
-      "MFat": 4,
-      "MMid": 0,
-      "MHead": 0
-     },
-     "n_genes": 4,
-     "degree": 31,
-     "min_P": 0.0113,
-     "min_FDR": 0.04943,
-     "total": 4
-    },
-    {
-     "no": 68,
+     "no": 56,
      "id": "map00520",
      "term": "Amino sugar and nucleotide sugar metabolism",
      "cls": "KEGG",
@@ -3661,7 +3331,7 @@ const VIEWS = [
      "total": 23
     },
     {
-     "no": 69,
+     "no": 57,
      "id": "map00541",
      "term": "Biosynthesis of various nucleotide sugars",
      "cls": "KEGG",
@@ -3683,7 +3353,7 @@ const VIEWS = [
      "total": 7
     },
     {
-     "no": 70,
+     "no": 58,
      "id": "map04130",
      "term": "SNARE interactions in vesicular transport",
      "cls": "KEGG",
@@ -3705,7 +3375,7 @@ const VIEWS = [
      "total": 7
     },
     {
-     "no": 71,
+     "no": 59,
      "id": "map01230",
      "term": "Biosynthesis of amino acids",
      "cls": "KEGG",
@@ -3727,7 +3397,7 @@ const VIEWS = [
      "total": 20
     },
     {
-     "no": 72,
+     "no": 60,
      "id": "map01200",
      "term": "Carbon metabolism",
      "cls": "KEGG",
@@ -3749,7 +3419,7 @@ const VIEWS = [
      "total": 27
     },
     {
-     "no": 73,
+     "no": 61,
      "id": "map00052",
      "term": "Galactose metabolism",
      "cls": "KEGG",
@@ -3771,7 +3441,7 @@ const VIEWS = [
      "total": 11
     },
     {
-     "no": 74,
+     "no": 62,
      "id": "map01210",
      "term": "2-Oxocarboxylic acid metabolism",
      "cls": "KEGG",
@@ -3793,7 +3463,7 @@ const VIEWS = [
      "total": 12
     },
     {
-     "no": 75,
+     "no": 63,
      "id": "map00400",
      "term": "Phenylalanine, tyrosine and tryptophan biosynthesis",
      "cls": "KEGG",
@@ -3815,7 +3485,7 @@ const VIEWS = [
      "total": 6
     },
     {
-     "no": 76,
+     "no": 64,
      "id": "map01250",
      "term": "Biosynthesis of nucleotide sugars",
      "cls": "KEGG",
@@ -3872,11 +3542,6 @@ const VIEWS = [
      "source": "map00983",
      "target": "map00140",
      "jaccard": 0.395
-    },
-    {
-     "source": "map00983",
-     "target": "map04976",
-     "jaccard": 0.386
     },
     {
      "source": "map00983",
@@ -4004,11 +3669,6 @@ const VIEWS = [
      "jaccard": 0.444
     },
     {
-     "source": "map00340",
-     "target": "map00601",
-     "jaccard": 0.444
-    },
-    {
      "source": "map00480",
      "target": "map00982",
      "jaccard": 0.349
@@ -4044,56 +3704,6 @@ const VIEWS = [
      "jaccard": 0.261
     },
     {
-     "source": "map04976",
-     "target": "map00140",
-     "jaccard": 0.472
-    },
-    {
-     "source": "map04976",
-     "target": "map00830",
-     "jaccard": 0.441
-    },
-    {
-     "source": "map04976",
-     "target": "map00040",
-     "jaccard": 0.415
-    },
-    {
-     "source": "map04976",
-     "target": "map00053",
-     "jaccard": 0.405
-    },
-    {
-     "source": "map04976",
-     "target": "map00860",
-     "jaccard": 0.395
-    },
-    {
-     "source": "map00604",
-     "target": "map00603",
-     "jaccard": 0.8
-    },
-    {
-     "source": "map00604",
-     "target": "map00511",
-     "jaccard": 0.533
-    },
-    {
-     "source": "map00604",
-     "target": "map00531",
-     "jaccard": 0.467
-    },
-    {
-     "source": "map00604",
-     "target": "map00601",
-     "jaccard": 0.444
-    },
-    {
-     "source": "map00604",
-     "target": "map00340",
-     "jaccard": 0.385
-    },
-    {
      "source": "map00620",
      "target": "map00340",
      "jaccard": 0.381
@@ -4117,16 +3727,6 @@ const VIEWS = [
      "source": "map00620",
      "target": "map00330",
      "jaccard": 0.308
-    },
-    {
-     "source": "map00511",
-     "target": "map00603",
-     "jaccard": 0.533
-    },
-    {
-     "source": "map00511",
-     "target": "map00531",
-     "jaccard": 0.5
     },
     {
      "source": "map00511",
@@ -4174,29 +3774,9 @@ const VIEWS = [
      "jaccard": 0.375
     },
     {
-     "source": "map00600",
-     "target": "map00603",
-     "jaccard": 0.429
-    },
-    {
-     "source": "map00600",
-     "target": "map00604",
-     "jaccard": 0.333
-    },
-    {
-     "source": "map00600",
-     "target": "map00531",
-     "jaccard": 0.2
-    },
-    {
      "source": "map00750",
      "target": "map00470",
      "jaccard": 0.5
-    },
-    {
-     "source": "map00750",
-     "target": "map00601",
-     "jaccard": 0.444
     },
     {
      "source": "map00750",
@@ -4212,16 +3792,6 @@ const VIEWS = [
      "source": "map00410",
      "target": "map00071",
      "jaccard": 0.35
-    },
-    {
-     "source": "map00603",
-     "target": "map00531",
-     "jaccard": 0.467
-    },
-    {
-     "source": "map00603",
-     "target": "map00601",
-     "jaccard": 0.444
     },
     {
      "source": "map00062",
@@ -4314,31 +3884,6 @@ const VIEWS = [
      "jaccard": 0.259
     },
     {
-     "source": "map04974",
-     "target": "map04512",
-     "jaccard": 0.368
-    },
-    {
-     "source": "map04974",
-     "target": "map04820",
-     "jaccard": 0.348
-    },
-    {
-     "source": "map04974",
-     "target": "map04518",
-     "jaccard": 0.333
-    },
-    {
-     "source": "map04974",
-     "target": "map00601",
-     "jaccard": 0.235
-    },
-    {
-     "source": "map04974",
-     "target": "map00532",
-     "jaccard": 0.211
-    },
-    {
      "source": "map00280",
      "target": "map00340",
      "jaccard": 0.389
@@ -4362,26 +3907,6 @@ const VIEWS = [
      "source": "map00071",
      "target": "map00380",
      "jaccard": 0.238
-    },
-    {
-     "source": "map00071",
-     "target": "map04973",
-     "jaccard": 0.214
-    },
-    {
-     "source": "map04973",
-     "target": "map00500",
-     "jaccard": 0.375
-    },
-    {
-     "source": "map04973",
-     "target": "map00601",
-     "jaccard": 0.222
-    },
-    {
-     "source": "map04973",
-     "target": "map04974",
-     "jaccard": 0.2
     },
     {
      "source": "map00500",
@@ -4474,16 +3999,6 @@ const VIEWS = [
      "jaccard": 0.385
     },
     {
-     "source": "map00061",
-     "target": "map00601",
-     "jaccard": 0.364
-    },
-    {
-     "source": "map00061",
-     "target": "map04920",
-     "jaccard": 0.357
-    },
-    {
      "source": "map00630",
      "target": "map00910",
      "jaccard": 0.429
@@ -4497,11 +4012,6 @@ const VIEWS = [
      "source": "map00630",
      "target": "map00250",
      "jaccard": 0.412
-    },
-    {
-     "source": "map00630",
-     "target": "map00601",
-     "jaccard": 0.308
     },
     {
      "source": "map00630",
@@ -4519,39 +4029,14 @@ const VIEWS = [
      "jaccard": 0.243
     },
     {
-     "source": "map03320",
-     "target": "map04920",
-     "jaccard": 0.214
-    },
-    {
-     "source": "map00130",
-     "target": "map00601",
-     "jaccard": 0.364
-    },
-    {
      "source": "map00130",
      "target": "map00360",
      "jaccard": 0.316
     },
     {
      "source": "map00130",
-     "target": "map00532",
-     "jaccard": 0.308
-    },
-    {
-     "source": "map00130",
      "target": "map04122",
      "jaccard": 0.308
-    },
-    {
-     "source": "map00130",
-     "target": "map04977",
-     "jaccard": 0.286
-    },
-    {
-     "source": "map00470",
-     "target": "map00601",
-     "jaccard": 0.444
     },
     {
      "source": "map00470",
@@ -4595,53 +4080,13 @@ const VIEWS = [
     },
     {
      "source": "map02010",
-     "target": "map00531",
-     "jaccard": 0.25
-    },
-    {
-     "source": "map02010",
      "target": "map00511",
      "jaccard": 0.24
-    },
-    {
-     "source": "map04820",
-     "target": "map04518",
-     "jaccard": 0.471
-    },
-    {
-     "source": "map04820",
-     "target": "map04512",
-     "jaccard": 0.438
-    },
-    {
-     "source": "map04820",
-     "target": "map00601",
-     "jaccard": 0.286
-    },
-    {
-     "source": "map04820",
-     "target": "map00532",
-     "jaccard": 0.25
-    },
-    {
-     "source": "map04213",
-     "target": "map04920",
-     "jaccard": 0.278
-    },
-    {
-     "source": "map04213",
-     "target": "map00601",
-     "jaccard": 0.267
     },
     {
      "source": "map04213",
      "target": "map04518",
      "jaccard": 0.238
-    },
-    {
-     "source": "map04213",
-     "target": "map00532",
-     "jaccard": 0.235
     },
     {
      "source": "map04213",
@@ -4674,41 +4119,6 @@ const VIEWS = [
      "jaccard": 0.538
     },
     {
-     "source": "map04512",
-     "target": "map00601",
-     "jaccard": 0.444
-    },
-    {
-     "source": "map04512",
-     "target": "map00532",
-     "jaccard": 0.364
-    },
-    {
-     "source": "map00532",
-     "target": "map00601",
-     "jaccard": 0.667
-    },
-    {
-     "source": "map00532",
-     "target": "map00534",
-     "jaccard": 0.625
-    },
-    {
-     "source": "map00532",
-     "target": "map04122",
-     "jaccard": 0.5
-    },
-    {
-     "source": "map00532",
-     "target": "map04977",
-     "jaccard": 0.444
-    },
-    {
-     "source": "map00532",
-     "target": "map00910",
-     "jaccard": 0.444
-    },
-    {
      "source": "map01232",
      "target": "map00230",
      "jaccard": 0.545
@@ -4725,11 +4135,6 @@ const VIEWS = [
     },
     {
      "source": "map01232",
-     "target": "map00601",
-     "jaccard": 0.267
-    },
-    {
-     "source": "map01232",
      "target": "map00250",
      "jaccard": 0.238
     },
@@ -4740,18 +4145,8 @@ const VIEWS = [
     },
     {
      "source": "map00670",
-     "target": "map00601",
-     "jaccard": 0.4
-    },
-    {
-     "source": "map00670",
      "target": "map00340",
      "jaccard": 0.357
-    },
-    {
-     "source": "map00670",
-     "target": "map00532",
-     "jaccard": 0.333
     },
     {
      "source": "map00670",
@@ -4779,74 +4174,19 @@ const VIEWS = [
      "jaccard": 0.226
     },
     {
-     "source": "map04518",
-     "target": "map00601",
-     "jaccard": 0.364
-    },
-    {
-     "source": "map04518",
-     "target": "map04920",
-     "jaccard": 0.357
-    },
-    {
-     "source": "map00531",
-     "target": "map00520",
-     "jaccard": 0.391
-    },
-    {
-     "source": "map00531",
-     "target": "map00750",
-     "jaccard": 0.375
-    },
-    {
-     "source": "map04977",
-     "target": "map00601",
-     "jaccard": 0.571
-    },
-    {
-     "source": "map04977",
-     "target": "map04122",
-     "jaccard": 0.444
-    },
-    {
-     "source": "map04977",
-     "target": "map00910",
-     "jaccard": 0.4
-    },
-    {
-     "source": "map04977",
-     "target": "map00534",
-     "jaccard": 0.4
-    },
-    {
      "source": "map00910",
      "target": "map00250",
      "jaccard": 0.636
     },
     {
      "source": "map00910",
-     "target": "map00601",
-     "jaccard": 0.571
-    },
-    {
-     "source": "map00910",
      "target": "map04122",
      "jaccard": 0.444
     },
     {
      "source": "map00640",
-     "target": "map00601",
-     "jaccard": 0.4
-    },
-    {
-     "source": "map00640",
      "target": "map00410",
      "jaccard": 0.35
-    },
-    {
-     "source": "map00640",
-     "target": "map00532",
-     "jaccard": 0.333
     },
     {
      "source": "map00640",
@@ -4864,34 +4204,9 @@ const VIEWS = [
      "jaccard": 0.464
     },
     {
-     "source": "map04122",
-     "target": "map00601",
-     "jaccard": 0.667
-    },
-    {
-     "source": "map04122",
-     "target": "map00534",
-     "jaccard": 0.444
-    },
-    {
-     "source": "map00534",
-     "target": "map00601",
-     "jaccard": 0.571
-    },
-    {
-     "source": "map00534",
-     "target": "map00910",
-     "jaccard": 0.4
-    },
-    {
      "source": "map00230",
      "target": "map00730",
      "jaccard": 0.238
-    },
-    {
-     "source": "map00230",
-     "target": "map00601",
-     "jaccard": 0.211
     },
     {
      "source": "map00230",
@@ -4905,63 +4220,13 @@ const VIEWS = [
     },
     {
      "source": "map04910",
-     "target": "map04920",
-     "jaccard": 0.333
-    },
-    {
-     "source": "map04910",
      "target": "map01212",
      "jaccard": 0.263
-    },
-    {
-     "source": "map04910",
-     "target": "map00601",
-     "jaccard": 0.25
-    },
-    {
-     "source": "map00260",
-     "target": "map00601",
-     "jaccard": 0.364
-    },
-    {
-     "source": "map04920",
-     "target": "map00601",
-     "jaccard": 0.5
-    },
-    {
-     "source": "map04920",
-     "target": "map00532",
-     "jaccard": 0.4
-    },
-    {
-     "source": "map04920",
-     "target": "map04122",
-     "jaccard": 0.4
-    },
-    {
-     "source": "map04920",
-     "target": "map04977",
-     "jaccard": 0.364
-    },
-    {
-     "source": "map04920",
-     "target": "map00910",
-     "jaccard": 0.364
-    },
-    {
-     "source": "map00240",
-     "target": "map00601",
-     "jaccard": 0.364
     },
     {
      "source": "map00240",
      "target": "map00770",
      "jaccard": 0.333
-    },
-    {
-     "source": "map00240",
-     "target": "map00532",
-     "jaccard": 0.308
     },
     {
      "source": "map00240",
@@ -4989,29 +4254,9 @@ const VIEWS = [
      "jaccard": 0.2
     },
     {
-     "source": "map04146",
-     "target": "map04920",
-     "jaccard": 0.2
-    },
-    {
-     "source": "map00730",
-     "target": "map00601",
-     "jaccard": 0.571
-    },
-    {
-     "source": "map00730",
-     "target": "map00532",
-     "jaccard": 0.444
-    },
-    {
      "source": "map00730",
      "target": "map04122",
      "jaccard": 0.444
-    },
-    {
-     "source": "map00730",
-     "target": "map04977",
-     "jaccard": 0.4
     },
     {
      "source": "map00730",
@@ -5019,34 +4264,9 @@ const VIEWS = [
      "jaccard": 0.4
     },
     {
-     "source": "map00250",
-     "target": "map00601",
-     "jaccard": 0.364
-    },
-    {
-     "source": "map00250",
-     "target": "map00532",
-     "jaccard": 0.308
-    },
-    {
-     "source": "map04142",
-     "target": "map00531",
-     "jaccard": 0.3
-    },
-    {
      "source": "map04142",
      "target": "map00511",
      "jaccard": 0.29
-    },
-    {
-     "source": "map04142",
-     "target": "map00604",
-     "jaccard": 0.25
-    },
-    {
-     "source": "map04142",
-     "target": "map00603",
-     "jaccard": 0.25
     },
     {
      "source": "map00520",
@@ -5059,34 +4279,9 @@ const VIEWS = [
      "jaccard": 0.375
     },
     {
-     "source": "map00520",
-     "target": "map00604",
-     "jaccard": 0.333
-    },
-    {
-     "source": "map00520",
-     "target": "map00603",
-     "jaccard": 0.333
-    },
-    {
-     "source": "map00541",
-     "target": "map00601",
-     "jaccard": 0.571
-    },
-    {
-     "source": "map00541",
-     "target": "map00532",
-     "jaccard": 0.444
-    },
-    {
      "source": "map00541",
      "target": "map04122",
      "jaccard": 0.444
-    },
-    {
-     "source": "map00541",
-     "target": "map04977",
-     "jaccard": 0.4
     },
     {
      "source": "map00541",
@@ -5095,23 +4290,8 @@ const VIEWS = [
     },
     {
      "source": "map04130",
-     "target": "map00601",
-     "jaccard": 0.571
-    },
-    {
-     "source": "map04130",
-     "target": "map00532",
-     "jaccard": 0.444
-    },
-    {
-     "source": "map04130",
      "target": "map04122",
      "jaccard": 0.444
-    },
-    {
-     "source": "map04130",
-     "target": "map04977",
-     "jaccard": 0.4
     },
     {
      "source": "map04130",
@@ -12495,228 +11675,6 @@ const VIEWS = [
     },
     {
      "no": 3,
-     "id": "map05017",
-     "term": "Spinocerebellar ataxia",
-     "cls": "KEGG",
-     "groups": [
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 0,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 17
-     },
-     "n_genes": 17,
-     "degree": 6,
-     "min_P": 2.4477098562897602e-20,
-     "min_FDR": 6.36404562635338e-19,
-     "gene_symbols": "Psmd13/Rpn11/Psmd8/Psma6/PSMB2/Psmb7/Sem1/Prosbeta6/Rpn2/PSMD2/PSMB6/PSMD9/Psmb5/Psma5/Prosalpha2/PSMA1/PSMC2"
-    },
-    {
-     "no": 4,
-     "id": "map05020",
-     "term": "Prion disease",
-     "cls": "KEGG",
-     "groups": [
-      "red",
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 17
-     },
-     "n_genes": 23,
-     "degree": 8,
-     "min_P": 1.0399037358599901e-14,
-     "min_FDR": 1.72303894630585e-13,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8/Psmd13/Rpn11/Psmd8/Psma6/PSMB2/Psmb7/Sem1/Prosbeta6/Rpn2/PSMD2/PSMB6/PSMD9/Psmb5/Psma5/Prosalpha2/PSMA1/PSMC2"
-    },
-    {
-     "no": 5,
-     "id": "map05014",
-     "term": "Amyotrophic lateral sclerosis",
-     "cls": "KEGG",
-     "groups": [
-      "red",
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 19
-     },
-     "n_genes": 25,
-     "degree": 5,
-     "min_P": 1.3254145740814201e-14,
-     "min_FDR": 1.72303894630585e-13,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8/Psmd13/Rpn11/Psmd8/Psma6/PSMB2/Psmb7/Sem1/Prosbeta6/Rpn2/PSMD2/PSMB6/PSMD9/TER94/Psmb5/Psma5/Prosalpha2/NOS/PSMA1/PSMC2"
-    },
-    {
-     "no": 6,
-     "id": "map05010",
-     "term": "Alzheimer disease",
-     "cls": "KEGG",
-     "groups": [
-      "red",
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 18
-     },
-     "n_genes": 24,
-     "degree": 7,
-     "min_P": 1.6774356978702e-14,
-     "min_FDR": 1.74453312578501e-13,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8/Psmd13/Rpn11/Psmd8/Psma6/PSMB2/Psmb7/Sem1/Prosbeta6/Rpn2/PSMD2/PSMB6/PSMD9/Psmb5/Psma5/Prosalpha2/NOS/PSMA1/PSMC2"
-    },
-    {
-     "no": 7,
-     "id": "map05012",
-     "term": "Parkinson disease",
-     "cls": "KEGG",
-     "groups": [
-      "red",
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 17
-     },
-     "n_genes": 23,
-     "degree": 13,
-     "min_P": 2.7028914520861e-14,
-     "min_FDR": 2.34250592514128e-13,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8/Psmd13/Rpn11/Psmd8/Psma6/PSMB2/Psmb7/Sem1/Prosbeta6/Rpn2/PSMD2/PSMB6/PSMD9/Psmb5/Psma5/Prosalpha2/PSMA1/PSMC2"
-    },
-    {
-     "no": 8,
-     "id": "map05022",
-     "term": "Pathways of neurodegeneration - multiple diseases",
-     "cls": "KEGG",
-     "groups": [
-      "red",
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 19
-     },
-     "n_genes": 25,
-     "degree": 5,
-     "min_P": 7.072209281823e-14,
-     "min_FDR": 5.2536411807828e-13,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8/Psmd13/Rpn11/Psmd8/Psma6/PSMB2/Psmb7/Sem1/Prosbeta6/Rpn2/PSMD2/PSMB6/PSMD9/TER94/Psmb5/Psma5/Prosalpha2/NOS/PSMA1/PSMC2"
-    },
-    {
-     "no": 9,
-     "id": "map05016",
-     "term": "Huntington disease",
-     "cls": "KEGG",
-     "groups": [
-      "red",
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 17
-     },
-     "n_genes": 23,
-     "degree": 8,
-     "min_P": 5.13180868712721e-13,
-     "min_FDR": 3.33567564663269e-12,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8/Psmd13/Rpn11/Psmd8/Psma6/PSMB2/Psmb7/Sem1/Prosbeta6/Rpn2/PSMD2/PSMB6/PSMD9/Psmb5/Psma5/Prosalpha2/PSMA1/PSMC2"
-    },
-    {
-     "no": 10,
-     "id": "map05169",
-     "term": "Epstein-Barr virus infection",
-     "cls": "KEGG",
-     "groups": [
-      "greenyellow"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 0,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 7
-     },
-     "n_genes": 7,
-     "degree": 5,
-     "min_P": 2.88153323821539e-07,
-     "min_FDR": 1.66488587096889e-06,
-     "gene_symbols": "Psmd13/Rpn11/Psmd8/Sem1/Rpn2/PSMD2/PSMC2"
-    },
-    {
-     "no": 11,
      "id": "map00670",
      "term": "One carbon pool by folate",
      "cls": "KEGG",
@@ -12743,7 +11701,7 @@ const VIEWS = [
      "gene_symbols": "ATIC/GART/692975/Sardh/Gldc"
     },
     {
-     "no": 12,
+     "no": 4,
      "id": "map00280",
      "term": "Valine, leucine and isoleucine degradation",
      "cls": "KEGG",
@@ -12770,7 +11728,7 @@ const VIEWS = [
      "gene_symbols": "hibch/alh-9/Echdc2/MCCC1/Mccc2"
     },
     {
-     "no": 13,
+     "no": 5,
      "id": "map00510",
      "term": "N-Glycan biosynthesis",
      "cls": "KEGG",
@@ -12797,34 +11755,7 @@ const VIEWS = [
      "gene_symbols": "alg11/wol/DOLK/Mogs/STT3B"
     },
     {
-     "no": 14,
-     "id": "map04932",
-     "term": "Non-alcoholic fatty liver disease",
-     "cls": "KEGG",
-     "groups": [
-      "red"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 0
-     },
-     "n_genes": 6,
-     "degree": 6,
-     "min_P": 8.67056728762713e-06,
-     "min_FDR": 0.0002980706211141,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8"
-    },
-    {
-     "no": 15,
+     "no": 6,
      "id": "map01200",
      "term": "Carbon metabolism",
      "cls": "KEGG",
@@ -12852,7 +11783,7 @@ const VIEWS = [
      "gene_symbols": "HAO1/RPE/692975/Gldc/Prps1/prps2/OGDH/SdhD/Idh3a/SdhA/Got2/CG11899"
     },
     {
-     "no": 16,
+     "no": 7,
      "id": "map00020",
      "term": "Citrate cycle (TCA cycle)",
      "cls": "KEGG",
@@ -12879,7 +11810,7 @@ const VIEWS = [
      "gene_symbols": "OGDH/SdhD/Idh3a/SdhA"
     },
     {
-     "no": 17,
+     "no": 8,
      "id": "map00190",
      "term": "Oxidative phosphorylation",
      "cls": "KEGG",
@@ -12906,7 +11837,7 @@ const VIEWS = [
      "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8"
     },
     {
-     "no": 18,
+     "no": 9,
      "id": "map01230",
      "term": "Biosynthesis of amino acids",
      "cls": "KEGG",
@@ -12934,34 +11865,7 @@ const VIEWS = [
      "gene_symbols": "RPE/692975/Prps1/PYCR1/AGAP003015/prps2/Idh3a/Got2/CG11899"
     },
     {
-     "no": 19,
-     "id": "map05415",
-     "term": "Diabetic cardiomyopathy",
-     "cls": "KEGG",
-     "groups": [
-      "red"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 0
-     },
-     "n_genes": 6,
-     "degree": 5,
-     "min_P": 5.25704317943537e-05,
-     "min_FDR": 0.0004415916270725,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8"
-    },
-    {
-     "no": 20,
+     "no": 10,
      "id": "map00230",
      "term": "Purine metabolism",
      "cls": "KEGG",
@@ -12988,34 +11892,7 @@ const VIEWS = [
      "gene_symbols": "Prat/ADSL/ATIC/GART/Prps1/prps2"
     },
     {
-     "no": 21,
-     "id": "map05208",
-     "term": "Chemical carcinogenesis - reactive oxygen species",
-     "cls": "KEGG",
-     "groups": [
-      "red"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 6,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 0
-     },
-     "n_genes": 6,
-     "degree": 5,
-     "min_P": 0.0001175792686057,
-     "min_FDR": 0.0007503432771442,
-     "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8"
-    },
-    {
-     "no": 22,
+     "no": 11,
      "id": "map04714",
      "term": "Thermogenesis",
      "cls": "KEGG",
@@ -13042,7 +11919,7 @@ const VIEWS = [
      "gene_symbols": "SdhD/Ndufb11/UQCRFS1/SdhA/CYC1/Y94H6A.8"
     },
     {
-     "no": 23,
+     "no": 12,
      "id": "map01210",
      "term": "2-Oxocarboxylic acid metabolism",
      "cls": "KEGG",
@@ -13069,34 +11946,7 @@ const VIEWS = [
      "gene_symbols": "OGDH/Idh3a/Got2"
     },
     {
-     "no": 24,
-     "id": "map01523",
-     "term": "Antifolate resistance",
-     "cls": "KEGG",
-     "groups": [
-      "brown"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 0,
-      "brown": 3,
-      "yellow": 0,
-      "green": 0,
-      "red": 0,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 0
-     },
-     "n_genes": 3,
-     "degree": 4,
-     "min_P": 0.00073883376843,
-     "min_FDR": 0.0081271714527306,
-     "gene_symbols": "ATIC/GART/692975"
-    },
-    {
-     "no": 25,
+     "no": 13,
      "id": "map04141",
      "term": "Protein processing in endoplasmic reticulum",
      "cls": "KEGG",
@@ -13125,7 +11975,7 @@ const VIEWS = [
      "gene_symbols": "shv/Lman1/Ssr4/Mogs/STT3B/Sel1l/SEC31A/Hyou1/SEC24C/CaBP1/NSFL1C/PLAA/TER94/Ube4b/Roc1a"
     },
     {
-     "no": 26,
+     "no": 14,
      "id": "map03082",
      "term": "ATP-dependent chromatin remodeling",
      "cls": "KEGG",
@@ -13152,7 +12002,7 @@ const VIEWS = [
      "gene_symbols": "Arp5/LOC101739655/Nurf-38/BRD7"
     },
     {
-     "no": 27,
+     "no": 15,
      "id": "map00785",
      "term": "Lipoic acid metabolism",
      "cls": "KEGG",
@@ -13179,7 +12029,7 @@ const VIEWS = [
      "gene_symbols": "OGDH/Lipt1"
     },
     {
-     "no": 28,
+     "no": 16,
      "id": "map00260",
      "term": "Glycine, serine and threonine metabolism",
      "cls": "KEGG",
@@ -13206,7 +12056,7 @@ const VIEWS = [
      "gene_symbols": "692975/Sardh/Gldc"
     },
     {
-     "no": 29,
+     "no": 17,
      "id": "map00250",
      "term": "Alanine, aspartate and glutamate metabolism",
      "cls": "KEGG",
@@ -13233,7 +12083,7 @@ const VIEWS = [
      "gene_symbols": "Prat/ADSL/AGAP003015"
     },
     {
-     "no": 30,
+     "no": 18,
      "id": "map00030",
      "term": "Pentose phosphate pathway",
      "cls": "KEGG",
@@ -13260,7 +12110,7 @@ const VIEWS = [
      "gene_symbols": "RPE/Prps1/prps2"
     },
     {
-     "no": 31,
+     "no": 19,
      "id": "map00630",
      "term": "Glyoxylate and dicarboxylate metabolism",
      "cls": "KEGG",
@@ -13287,34 +12137,7 @@ const VIEWS = [
      "gene_symbols": "HAO1/692975/Gldc"
     },
     {
-     "no": 32,
-     "id": "map05146",
-     "term": "Amoebiasis",
-     "cls": "KEGG",
-     "groups": [
-      "blue"
-     ],
-     "grp": {
-      "turquoise": 0,
-      "blue": 3,
-      "brown": 0,
-      "yellow": 0,
-      "green": 0,
-      "red": 0,
-      "black": 0,
-      "pink": 0,
-      "magenta": 0,
-      "purple": 0,
-      "greenyellow": 0
-     },
-     "n_genes": 3,
-     "degree": 0,
-     "min_P": 0.0004460912196439,
-     "min_FDR": 0.0316724765947176,
-     "gene_symbols": "Col4a1/calm/emb-9"
-    },
-    {
-     "no": 33,
+     "no": 20,
      "id": "map00270",
      "term": "Cysteine and methionine metabolism",
      "cls": "KEGG",
@@ -13343,233 +12166,13 @@ const VIEWS = [
    ],
    "edges": [
     {
-     "source": "map03050",
-     "target": "map05017",
-     "jaccard": 0.944
-    },
-    {
-     "source": "map03050",
-     "target": "map05012",
-     "jaccard": 0.708
-    },
-    {
-     "source": "map03050",
-     "target": "map05016",
-     "jaccard": 0.708
-    },
-    {
-     "source": "map03050",
-     "target": "map05020",
-     "jaccard": 0.708
-    },
-    {
-     "source": "map03050",
-     "target": "map05010",
-     "jaccard": 0.68
-    },
-    {
-     "source": "map05017",
-     "target": "map05012",
-     "jaccard": 0.739
-    },
-    {
-     "source": "map05017",
-     "target": "map05016",
-     "jaccard": 0.739
-    },
-    {
-     "source": "map05017",
-     "target": "map05020",
-     "jaccard": 0.739
-    },
-    {
-     "source": "map05017",
-     "target": "map05010",
-     "jaccard": 0.708
-    },
-    {
-     "source": "map05020",
-     "target": "map05012",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map05020",
-     "target": "map05016",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map05020",
-     "target": "map05010",
-     "jaccard": 0.958
-    },
-    {
-     "source": "map05020",
-     "target": "map05014",
-     "jaccard": 0.92
-    },
-    {
-     "source": "map05020",
-     "target": "map05022",
-     "jaccard": 0.92
-    },
-    {
-     "source": "map05014",
-     "target": "map05022",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map05014",
-     "target": "map05010",
-     "jaccard": 0.96
-    },
-    {
-     "source": "map05014",
-     "target": "map05012",
-     "jaccard": 0.92
-    },
-    {
-     "source": "map05014",
-     "target": "map05016",
-     "jaccard": 0.92
-    },
-    {
-     "source": "map05010",
-     "target": "map05022",
-     "jaccard": 0.96
-    },
-    {
-     "source": "map05010",
-     "target": "map05012",
-     "jaccard": 0.958
-    },
-    {
-     "source": "map05010",
-     "target": "map05016",
-     "jaccard": 0.958
-    },
-    {
-     "source": "map05012",
-     "target": "map05016",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map05012",
-     "target": "map05022",
-     "jaccard": 0.92
-    },
-    {
-     "source": "map05022",
-     "target": "map05016",
-     "jaccard": 0.92
-    },
-    {
-     "source": "map05169",
-     "target": "map05017",
-     "jaccard": 0.412
-    },
-    {
-     "source": "map05169",
-     "target": "map03050",
-     "jaccard": 0.389
-    },
-    {
-     "source": "map05169",
-     "target": "map05012",
-     "jaccard": 0.304
-    },
-    {
-     "source": "map05169",
-     "target": "map05016",
-     "jaccard": 0.304
-    },
-    {
-     "source": "map05169",
-     "target": "map05020",
-     "jaccard": 0.304
-    },
-    {
-     "source": "map04932",
-     "target": "map00190",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map04932",
-     "target": "map04714",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map04932",
-     "target": "map05208",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map04932",
-     "target": "map05415",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map04932",
-     "target": "map05012",
-     "jaccard": 0.261
-    },
-    {
      "source": "map00190",
      "target": "map04714",
      "jaccard": 1.0
-    },
-    {
-     "source": "map00190",
-     "target": "map05208",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map00190",
-     "target": "map05415",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map00190",
-     "target": "map05012",
-     "jaccard": 0.261
-    },
-    {
-     "source": "map05415",
-     "target": "map04714",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map05415",
-     "target": "map05208",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map05415",
-     "target": "map05012",
-     "jaccard": 0.261
-    },
-    {
-     "source": "map05208",
-     "target": "map04714",
-     "jaccard": 1.0
-    },
-    {
-     "source": "map05208",
-     "target": "map05012",
-     "jaccard": 0.261
-    },
-    {
-     "source": "map04714",
-     "target": "map05012",
-     "jaccard": 0.261
     },
     {
      "source": "map00670",
      "target": "map00260",
-     "jaccard": 0.6
-    },
-    {
-     "source": "map00670",
-     "target": "map01523",
      "jaccard": 0.6
     },
     {
@@ -13591,21 +12194,6 @@ const VIEWS = [
      "source": "map00230",
      "target": "map00250",
      "jaccard": 0.286
-    },
-    {
-     "source": "map00230",
-     "target": "map01523",
-     "jaccard": 0.286
-    },
-    {
-     "source": "map01523",
-     "target": "map00260",
-     "jaccard": 0.2
-    },
-    {
-     "source": "map01523",
-     "target": "map00630",
-     "jaccard": 0.2
     },
     {
      "source": "map00260",
@@ -13635,11 +12223,6 @@ const VIEWS = [
     {
      "source": "map00020",
      "target": "map04714",
-     "jaccard": 0.25
-    },
-    {
-     "source": "map00020",
-     "target": "map04932",
      "jaccard": 0.25
     },
     {
@@ -14344,25 +12927,6 @@ const VIEWS = [
     },
     {
      "no": 7,
-     "id": "map00311",
-     "term": "Penicillin and cephalosporin biosynthesis",
-     "cls": "KEGG",
-     "groups": [
-      "C"
-     ],
-     "grp": {
-      "A": 0,
-      "B": 0,
-      "C": 4
-     },
-     "n_genes": 4,
-     "degree": 13,
-     "min_P": 0.000482,
-     "min_FDR": 0.023946,
-     "gene_symbols": "daao-1/AKR1B1/LOC101740334/DDO"
-    },
-    {
-     "no": 8,
      "id": "map00053",
      "term": "Ascorbate and aldarate metabolism",
      "cls": "KEGG",
@@ -14381,7 +12945,7 @@ const VIEWS = [
      "gene_symbols": "AKR1B1/LOC101740334/ALDH1B1/UTG2"
     },
     {
-     "no": 9,
+     "no": 8,
      "id": "map03320",
      "term": "PPAR signaling pathway",
      "cls": "KEGG",
@@ -14400,7 +12964,7 @@ const VIEWS = [
      "gene_symbols": "FAD9/AKR1B1/LOC101740334/CG5009/SLC27A4/D11DS/Pepck"
     },
     {
-     "no": 10,
+     "no": 9,
      "id": "map00630",
      "term": "Glyoxylate and dicarboxylate metabolism",
      "cls": "KEGG",
@@ -14419,7 +12983,7 @@ const VIEWS = [
      "gene_symbols": "hyi/AKR1B1/LOC101740334/GCSH/GRHPR/afmid"
     },
     {
-     "no": 11,
+     "no": 10,
      "id": "map00860",
      "term": "Porphyrin metabolism",
      "cls": "KEGG",
@@ -14438,7 +13002,7 @@ const VIEWS = [
      "gene_symbols": "Hsc70-3/AKR1B1/LOC101740334/UTG2"
     },
     {
-     "no": 12,
+     "no": 11,
      "id": "map00592",
      "term": "alpha-Linolenic acid metabolism",
      "cls": "KEGG",
@@ -14457,26 +13021,7 @@ const VIEWS = [
      "gene_symbols": "LOC101737302/AKR1B1/LOC101740334/CG5009/PA2"
     },
     {
-     "no": 13,
-     "id": "map04931",
-     "term": "Insulin resistance",
-     "cls": "KEGG",
-     "groups": [
-      "C"
-     ],
-     "grp": {
-      "A": 0,
-      "B": 0,
-      "C": 6
-     },
-     "n_genes": 6,
-     "degree": 5,
-     "min_P": 0.001075,
-     "min_FDR": 0.031257,
-     "gene_symbols": "AKR1B1/LOC101740334/Gbs-76A/SLC27A4/Pepck/Tor"
-    },
-    {
-     "no": 14,
+     "no": 12,
      "id": "map01240",
      "term": "Biosynthesis of cofactors",
      "cls": "KEGG",
@@ -14495,7 +13040,7 @@ const VIEWS = [
      "gene_symbols": "Hsc70-3/AK1/AKR1B1/LOC101740334/afmid/ALDH1B1/CG11899/UTG2"
     },
     {
-     "no": 15,
+     "no": 13,
      "id": "map00140",
      "term": "Steroid hormone biosynthesis",
      "cls": "KEGG",
@@ -14514,7 +13059,7 @@ const VIEWS = [
      "gene_symbols": "AKR1B1/LOC101740334/UTG2"
     },
     {
-     "no": 16,
+     "no": 14,
      "id": "map00830",
      "term": "Retinol metabolism",
      "cls": "KEGG",
@@ -14533,7 +13078,7 @@ const VIEWS = [
      "gene_symbols": "AKR1B1/LOC101740334/UTG2"
     },
     {
-     "no": 17,
+     "no": 15,
      "id": "map00982",
      "term": "Drug metabolism - cytochrome P450",
      "cls": "KEGG",
@@ -14552,45 +13097,7 @@ const VIEWS = [
      "gene_symbols": "GST1/AKR1B1/LOC101740334/UTG2"
     },
     {
-     "no": 18,
-     "id": "map04612",
-     "term": "Antigen processing and presentation",
-     "cls": "KEGG",
-     "groups": [
-      "C"
-     ],
-     "grp": {
-      "A": 0,
-      "B": 0,
-      "C": 5
-     },
-     "n_genes": 5,
-     "degree": 5,
-     "min_P": 0.002058,
-     "min_FDR": 0.042727,
-     "gene_symbols": "crt/Hsc70-3/AKR1B1/LOC101740334/GILT1"
-    },
-    {
-     "no": 19,
-     "id": "map05204",
-     "term": "Chemical carcinogenesis - DNA adducts",
-     "cls": "KEGG",
-     "groups": [
-      "C"
-     ],
-     "grp": {
-      "A": 0,
-      "B": 0,
-      "C": 7
-     },
-     "n_genes": 7,
-     "degree": 5,
-     "min_P": 0.002103,
-     "min_FDR": 0.042727,
-     "gene_symbols": "GST1/AKR1B1/LOC101740334/UTG2"
-    },
-    {
-     "no": 20,
+     "no": 16,
      "id": "map00330",
      "term": "Arginine and proline metabolism",
      "cls": "KEGG",
@@ -14609,7 +13116,7 @@ const VIEWS = [
      "gene_symbols": "daao-1/AKR1B1/LOC101740334/DDO/ALDH1B1"
     },
     {
-     "no": 21,
+     "no": 17,
      "id": "map00591",
      "term": "Linoleic acid metabolism",
      "cls": "KEGG",
@@ -14628,7 +13135,7 @@ const VIEWS = [
      "gene_symbols": "LOC101737302/AKR1B1/LOC101740334/PA2"
     },
     {
-     "no": 22,
+     "no": 18,
      "id": "map00980",
      "term": "Metabolism of xenobiotics by cytochrome P450",
      "cls": "KEGG",
@@ -14647,7 +13154,7 @@ const VIEWS = [
      "gene_symbols": "GST1/AKR1B1/LOC101740334/UTG2"
     },
     {
-     "no": 23,
+     "no": 19,
      "id": "map00983",
      "term": "Drug metabolism - other enzymes",
      "cls": "KEGG",
@@ -14667,12 +13174,6 @@ const VIEWS = [
     }
    ],
    "edges": [
-    {
-     "source": "map04624",
-     "target": "map00311",
-     "jaccard": 0.133,
-     "shared": 2
-    },
     {
      "source": "map04624",
      "target": "map00470",
@@ -14705,12 +13206,6 @@ const VIEWS = [
     },
     {
      "source": "map04141",
-     "target": "map04612",
-     "jaccard": 0.267,
-     "shared": 4
-    },
-    {
-     "source": "map04141",
      "target": "map00860",
      "jaccard": 0.167,
      "shared": 3
@@ -14720,18 +13215,6 @@ const VIEWS = [
      "target": "map01240",
      "jaccard": 0.136,
      "shared": 3
-    },
-    {
-     "source": "map04141",
-     "target": "map00311",
-     "jaccard": 0.125,
-     "shared": 2
-    },
-    {
-     "source": "map00260",
-     "target": "map00311",
-     "jaccard": 0.5,
-     "shared": 4
     },
     {
      "source": "map00260",
@@ -14771,12 +13254,6 @@ const VIEWS = [
     },
     {
      "source": "map00981",
-     "target": "map00311",
-     "jaccard": 0.222,
-     "shared": 2
-    },
-    {
-     "source": "map00981",
      "target": "map00470",
      "jaccard": 0.222,
      "shared": 2
@@ -14785,18 +13262,6 @@ const VIEWS = [
      "source": "map00981",
      "target": "map00591",
      "jaccard": 0.222,
-     "shared": 2
-    },
-    {
-     "source": "map04213",
-     "target": "map04931",
-     "jaccard": 0.273,
-     "shared": 3
-    },
-    {
-     "source": "map04213",
-     "target": "map00311",
-     "jaccard": 0.2,
      "shared": 2
     },
     {
@@ -14813,12 +13278,6 @@ const VIEWS = [
     },
     {
      "source": "map00470",
-     "target": "map00311",
-     "jaccard": 1.0,
-     "shared": 4
-    },
-    {
-     "source": "map00470",
      "target": "map00330",
      "jaccard": 0.8,
      "shared": 4
@@ -14831,24 +13290,6 @@ const VIEWS = [
     },
     {
      "source": "map00470",
-     "target": "map00592",
-     "jaccard": 0.286,
-     "shared": 2
-    },
-    {
-     "source": "map00311",
-     "target": "map00330",
-     "jaccard": 0.8,
-     "shared": 4
-    },
-    {
-     "source": "map00311",
-     "target": "map00591",
-     "jaccard": 0.333,
-     "shared": 2
-    },
-    {
-     "source": "map00311",
      "target": "map00592",
      "jaccard": 0.286,
      "shared": 2
@@ -14885,21 +13326,9 @@ const VIEWS = [
     },
     {
      "source": "map03320",
-     "target": "map04931",
-     "jaccard": 0.444,
-     "shared": 4
-    },
-    {
-     "source": "map03320",
      "target": "map00592",
      "jaccard": 0.333,
      "shared": 3
-    },
-    {
-     "source": "map03320",
-     "target": "map00311",
-     "jaccard": 0.222,
-     "shared": 2
     },
     {
      "source": "map03320",
@@ -14911,12 +13340,6 @@ const VIEWS = [
      "source": "map03320",
      "target": "map00591",
      "jaccard": 0.222,
-     "shared": 2
-    },
-    {
-     "source": "map00630",
-     "target": "map00311",
-     "jaccard": 0.25,
      "shared": 2
     },
     {
@@ -14970,24 +13393,6 @@ const VIEWS = [
     {
      "source": "map00592",
      "target": "map00330",
-     "jaccard": 0.25,
-     "shared": 2
-    },
-    {
-     "source": "map04931",
-     "target": "map00311",
-     "jaccard": 0.25,
-     "shared": 2
-    },
-    {
-     "source": "map04931",
-     "target": "map00470",
-     "jaccard": 0.25,
-     "shared": 2
-    },
-    {
-     "source": "map04931",
-     "target": "map00591",
      "jaccard": 0.25,
      "shared": 2
     },
@@ -15059,63 +13464,9 @@ const VIEWS = [
     },
     {
      "source": "map00982",
-     "target": "map05204",
-     "jaccard": 1.0,
-     "shared": 7
-    },
-    {
-     "source": "map00982",
      "target": "map00983",
      "jaccard": 0.875,
      "shared": 7
-    },
-    {
-     "source": "map04612",
-     "target": "map00860",
-     "jaccard": 0.333,
-     "shared": 3
-    },
-    {
-     "source": "map04612",
-     "target": "map00311",
-     "jaccard": 0.286,
-     "shared": 2
-    },
-    {
-     "source": "map04612",
-     "target": "map00470",
-     "jaccard": 0.286,
-     "shared": 2
-    },
-    {
-     "source": "map04612",
-     "target": "map00591",
-     "jaccard": 0.286,
-     "shared": 2
-    },
-    {
-     "source": "map05204",
-     "target": "map00980",
-     "jaccard": 1.0,
-     "shared": 7
-    },
-    {
-     "source": "map05204",
-     "target": "map00983",
-     "jaccard": 0.875,
-     "shared": 7
-    },
-    {
-     "source": "map05204",
-     "target": "map00140",
-     "jaccard": 0.857,
-     "shared": 6
-    },
-    {
-     "source": "map05204",
-     "target": "map00830",
-     "jaccard": 0.857,
-     "shared": 6
     },
     {
      "source": "map00330",
